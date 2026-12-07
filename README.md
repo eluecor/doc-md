@@ -2,6 +2,8 @@
 
 **Bidirectional Markdown + LaTeX ↔ Microsoft Word (`.docx`) Editor**
 
+🚀 **Live Demo (GitHub Pages):** https://eluecor.github.io/doc-md/
+
 DocxMD Studio is a standalone, zero-backend web application built with **HTML, JavaScript, and CSS** for authoring technical documents in Markdown with LaTeX math and converting them bidirectionally with **Microsoft Word (`.docx`)** while preserving custom styles, native Word equations (OMML), tables, images, charts, and vector shapes.
 
 ---
@@ -83,6 +85,18 @@ docx-markdown-studio/
     ├── katex.min.css
     └── fonts/             # KaTeX WOFF2 web fonts
 ```
+
+---
+
+## Screenshots
+
+| Main Workspace (Ribbon + Split Editor & Preview) | Bidirectional Equation Editor (`Ctrl+E`) |
+| :---: | :---: |
+| ![Main Workspace](screenshots/01-main-workspace.png) | ![Equation Editor](screenshots/02-equation-editor.png) |
+
+| Document Outline & Style Panel | SVG Shape Builder |
+| :---: | :---: |
+| ![Outline and Styles](screenshots/03-outline-and-styles.png) | ![SVG Shape Builder](screenshots/04-svg-shape-builder.png) |
 
 ---
 
